@@ -1,0 +1,25 @@
+.nav {
+  display: flex;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a.active {
+  text-decoration: underline;
+}
+
+.main {
+  padding: 16px;
+  min-height: 70vh;
+}
+
+.footer {
+  padding: 12px 16px;
+  border-top: 1px solid #ddd;
+}
